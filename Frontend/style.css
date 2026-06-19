@@ -1,0 +1,79 @@
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#0f0f1a;--card:#1a1a2e;--border:rgba(255,255,255,0.08);--primary:#6c63ff;--text:#e2e8f0;--dim:#94a3b8}
+body{font-family:'Segoe UI',sans-serif;background:var(--bg);color:var(--text);height:100vh;overflow:hidden}
+.builder{display:grid;grid-template-columns:420px 1fr;height:100vh}
+
+/* FORM PANEL */
+.form-panel{background:var(--card);border-right:1px solid var(--border);overflow-y:auto;display:flex;flex-direction:column}
+.panel-header{display:flex;justify-content:space-between;align-items:center;padding:20px 24px;border-bottom:1px solid var(--border);position:sticky;top:0;background:var(--card);z-index:10}
+.logo{font-size:1.1rem;font-weight:800;color:var(--primary)}
+.logo i{margin-right:8px}
+.btn-print{padding:8px 16px;background:var(--primary);color:#fff;border:none;border-radius:8px;cursor:pointer;font-size:0.85rem;display:flex;align-items:center;gap:6px}
+.sections{padding:20px 24px;display:flex;flex-direction:column;gap:20px}
+.section-block{background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:12px;padding:18px}
+.section-block h4{font-size:0.88rem;color:var(--primary);margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.form-group{margin-bottom:12px}
+.form-group label{display:block;font-size:0.78rem;color:var(--dim);margin-bottom:4px}
+.form-group input,.form-group textarea,.form-group select{width:100%;padding:9px 12px;background:rgba(255,255,255,0.05);border:1px solid var(--border);border-radius:8px;color:var(--text);font-size:0.88rem;outline:none;font-family:inherit}
+.form-group input:focus,.form-group textarea:focus{border-color:var(--primary)}
+.form-group textarea{resize:vertical}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.exp-item,.edu-item{background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:10px;padding:14px;margin-bottom:10px;position:relative}
+.remove-btn{position:absolute;top:10px;right:10px;background:none;border:none;color:var(--dim);cursor:pointer;font-size:0.85rem}
+.remove-btn:hover{color:#f87171}
+.btn-add{width:100%;padding:9px;background:rgba(108,99,255,0.1);border:1px dashed rgba(108,99,255,0.4);color:var(--primary);border-radius:8px;cursor:pointer;font-size:0.85rem;display:flex;align-items:center;justify-content:center;gap:6px}
+.btn-add:hover{background:rgba(108,99,255,0.2)}
+
+/* PREVIEW PANEL */
+.preview-panel{background:#fff;overflow-y:auto;padding:40px;color:#1a202c;font-family:'Georgia',serif}
+.r-header{background:#1a365d;color:#fff;padding:32px 36px;margin:-40px -40px 0;border-radius:0}
+.r-header h1{font-size:2rem;font-weight:700;margin-bottom:4px}
+.r-subtitle{font-size:1rem;color:#bee3f8;margin-bottom:14px}
+.r-contact{display:flex;gap:20px;flex-wrap:wrap;font-size:0.82rem;color:#bee3f8}
+.r-contact span{display:flex;align-items:center;gap:5px}
+.r-body{padding:28px 0}
+.r-section{margin-bottom:24px}
+.r-section-title{font-size:0.75rem;text-transform:uppercase;letter-spacing:2px;color:#2b6cb0;font-weight:700;border-bottom:2px solid #2b6cb0;padding-bottom:4px;margin-bottom:14px;font-family:'Segoe UI',sans-serif}
+.r-exp-item,.r-edu-item{margin-bottom:14px}
+.r-item-header{display:flex;justify-content:space-between;align-items:flex-start}
+.r-item-title{font-size:0.95rem;font-weight:700;color:#1a202c}
+.r-item-date{font-size:0.8rem;color:#718096;font-family:'Segoe UI',sans-serif}
+.r-item-sub{font-size:0.85rem;color:#2b6cb0;margin-bottom:4px;font-family:'Segoe UI',sans-serif}
+.r-item-desc{font-size:0.85rem;color:#4a5568;line-height:1.6;font-family:'Segoe UI',sans-serif}
+.r-summary{font-size:0.9rem;color:#4a5568;line-height:1.7}
+.skills-wrap{display:flex;flex-wrap:wrap;gap:8px}
+.skill-tag{background:#ebf8ff;color:#2b6cb0;padding:4px 12px;border-radius:20px;font-size:0.8rem;font-family:'Segoe UI',sans-serif}
+
+@media print{
+  .form-panel{display:none}
+  .builder{grid-template-columns:1fr;height:auto}
+  .preview-panel{padding:0;overflow:visible}
+  .r-header{margin:0}
+}
+@media(max-width:900px){.builder{grid-template-columns:1fr;height:auto;overflow:auto}.form-panel{height:auto;overflow:visible}.preview-panel{min-height:600px}}
+
+/* ── OPTIONAL TAG ── */
+.optional-tag {
+  font-size: 0.7rem;
+  font-weight: 400;
+  color: var(--dim);
+  background: rgba(255,255,255,0.06);
+  padding: 2px 8px;
+  border-radius: 20px;
+  margin-left: 8px;
+  vertical-align: middle;
+}
+
+/* ── PROJECT LINK ── */
+.r-proj-link {
+  font-size: 0.78rem;
+  color: #2b6cb0;
+  text-decoration: none;
+  font-family: 'Segoe UI', sans-serif;
+}
+.r-proj-link:hover { text-decoration: underline; }
+
+/* ── CERTIFICATE ITEM ── */
+.r-cert-item {
+  margin-bottom: 12px;
+}
